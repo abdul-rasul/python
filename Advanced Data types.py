@@ -40,4 +40,4 @@ for person in people:
 sorted_people = sorted(people, key=lambda p: p['age'], reverse=True)
 print('Sorted by age (descending)')  
 for person in sorted_people:  
-    print(sorted_people)
+    print(person)
